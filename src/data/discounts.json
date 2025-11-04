@@ -1,0 +1,40 @@
+{
+  "discounts": [
+    {
+      "Id": "DISC-BUNDLE-001",
+      "Name": "Internet + Mobile Bundle Credit",
+      "vlocity_cmt__DiscountType__c": "Fixed",
+      "vlocity_cmt__DiscountValue__c": 25.0,
+      "vlocity_cmt__ApplyTo__c": "Cart",
+      "IsActive": true,
+      "vlocity_cmt__RequiredProductFamilies__c": ["Internet", "Mobile"],
+      "vlocity_cmt__MinimumQuantity__c": null,
+      "vlocity_cmt__EffectiveStartDate__c": "2024-01-01T00:00:00Z",
+      "vlocity_cmt__EffectiveEndDate__c": null
+    },
+    {
+      "Id": "DISC-FIBER-001",
+      "Name": "Fiber Upgrade Promotion",
+      "vlocity_cmt__DiscountType__c": "Percentage",
+      "vlocity_cmt__DiscountValue__c": 10.0,
+      "vlocity_cmt__ApplyTo__c": "LineItem",
+      "IsActive": false,
+      "vlocity_cmt__RequiredProductFamilies__c": ["Internet"],
+      "vlocity_cmt__MinimumQuantity__c": null,
+      "vlocity_cmt__EffectiveStartDate__c": "2024-01-01T00:00:00Z",
+      "vlocity_cmt__EffectiveEndDate__c": "2024-06-30T23:59:59Z"
+    },
+    {
+      "Id": "DISC-MOB-001",
+      "Name": "Multi-Line Discount",
+      "vlocity_cmt__DiscountType__c": "Fixed",
+      "vlocity_cmt__DiscountValue__c": 5.0,
+      "vlocity_cmt__ApplyTo__c": "LineItem",
+      "IsActive": false,
+      "vlocity_cmt__RequiredProductFamilies__c": ["Mobile"],
+      "vlocity_cmt__MinimumQuantity__c": 3,
+      "vlocity_cmt__EffectiveStartDate__c": "2024-01-01T00:00:00Z",
+      "vlocity_cmt__EffectiveEndDate__c": null
+    }
+  ]
+}

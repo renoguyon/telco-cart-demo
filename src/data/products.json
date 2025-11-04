@@ -1,0 +1,222 @@
+{
+  "products": [
+    {
+      "Id": "PROD-INT-001",
+      "Name": "Fiber 100 Internet",
+      "ProductCode": "FBR-100",
+      "Family": "Internet",
+      "Description": "High-speed fiber internet with 100 Mbps download",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 1,
+      "vlocity_cmt__JSONAttribute__c": {
+        "downloadSpeedMbps": 100,
+        "uploadSpeedMbps": 50,
+        "dataAllowance": "unlimited",
+        "technology": "fiber"
+      }
+    },
+    {
+      "Id": "PROD-INT-002",
+      "Name": "Fiber 500 Internet",
+      "ProductCode": "FBR-500",
+      "Family": "Internet",
+      "Description": "Ultra-fast fiber internet with 500 Mbps download",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 1,
+      "vlocity_cmt__JSONAttribute__c": {
+        "downloadSpeedMbps": 500,
+        "uploadSpeedMbps": 250,
+        "dataAllowance": "unlimited",
+        "technology": "fiber"
+      }
+    },
+    {
+      "Id": "PROD-INT-003",
+      "Name": "Fiber 1000 Internet",
+      "ProductCode": "FBR-1000",
+      "Family": "Internet",
+      "Description": "Gigabit fiber internet with 1000 Mbps download",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 1,
+      "vlocity_cmt__JSONAttribute__c": {
+        "downloadSpeedMbps": 1000,
+        "uploadSpeedMbps": 500,
+        "dataAllowance": "unlimited",
+        "technology": "fiber"
+      }
+    },
+    {
+      "Id": "PROD-INT-004",
+      "Name": "DSL 25 Internet",
+      "ProductCode": "DSL-25",
+      "Family": "Internet",
+      "Description": "Reliable DSL internet with 25 Mbps download",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 1,
+      "vlocity_cmt__JSONAttribute__c": {
+        "downloadSpeedMbps": 25,
+        "uploadSpeedMbps": 5,
+        "dataAllowance": "unlimited",
+        "technology": "dsl"
+      }
+    },
+    {
+      "Id": "PROD-INT-005",
+      "Name": "DSL 50 Internet",
+      "ProductCode": "DSL-50",
+      "Family": "Internet",
+      "Description": "Fast DSL internet with 50 Mbps download",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 1,
+      "vlocity_cmt__JSONAttribute__c": {
+        "downloadSpeedMbps": 50,
+        "uploadSpeedMbps": 10,
+        "dataAllowance": "unlimited",
+        "technology": "dsl"
+      }
+    },
+    {
+      "Id": "PROD-MOB-001",
+      "Name": "Mobile 5GB Plan",
+      "ProductCode": "MOB-5GB",
+      "Family": "Mobile",
+      "Description": "5GB data plan with unlimited talk and text",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 10,
+      "vlocity_cmt__JSONAttribute__c": {
+        "dataAllowanceGB": 5,
+        "voiceMinutes": "unlimited",
+        "smsIncluded": true,
+        "networkType": "4G"
+      }
+    },
+    {
+      "Id": "PROD-MOB-002",
+      "Name": "Mobile 10GB Plan",
+      "ProductCode": "MOB-10GB",
+      "Family": "Mobile",
+      "Description": "10GB data plan with unlimited talk and text",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 10,
+      "vlocity_cmt__JSONAttribute__c": {
+        "dataAllowanceGB": 10,
+        "voiceMinutes": "unlimited",
+        "smsIncluded": true,
+        "networkType": "4G"
+      }
+    },
+    {
+      "Id": "PROD-MOB-003",
+      "Name": "Mobile 20GB 5G Plan",
+      "ProductCode": "MOB-20GB-5G",
+      "Family": "Mobile",
+      "Description": "20GB 5G data plan with unlimited talk and text",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 10,
+      "vlocity_cmt__JSONAttribute__c": {
+        "dataAllowanceGB": 20,
+        "voiceMinutes": "unlimited",
+        "smsIncluded": true,
+        "networkType": "5G"
+      }
+    },
+    {
+      "Id": "PROD-MOB-004",
+      "Name": "Mobile Unlimited 5G Plan",
+      "ProductCode": "MOB-UNLIM-5G",
+      "Family": "Mobile",
+      "Description": "Unlimited 5G data with unlimited talk and text",
+      "IsActive": true,
+      "vlocity_cmt__MinQuantity__c": 1,
+      "vlocity_cmt__MaxQuantity__c": 10,
+      "vlocity_cmt__JSONAttribute__c": {
+        "dataAllowanceGB": 999999,
+        "voiceMinutes": "unlimited",
+        "smsIncluded": true,
+        "networkType": "5G"
+      }
+    }
+  ],
+  "pricebook": [
+    {
+      "Id": "PBE-INT-001",
+      "Product2Id": "PROD-INT-001",
+      "UnitPrice": 49.99,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 49.99,
+      "vlocity_cmt__OneTimeCharge__c": 50.0
+    },
+    {
+      "Id": "PBE-INT-002",
+      "Product2Id": "PROD-INT-002",
+      "UnitPrice": 79.99,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 79.99,
+      "vlocity_cmt__OneTimeCharge__c": 75.0
+    },
+    {
+      "Id": "PBE-INT-003",
+      "Product2Id": "PROD-INT-003",
+      "UnitPrice": 99.99,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 99.99,
+      "vlocity_cmt__OneTimeCharge__c": 100.0
+    },
+    {
+      "Id": "PBE-INT-004",
+      "Product2Id": "PROD-INT-004",
+      "UnitPrice": 39.99,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 39.99,
+      "vlocity_cmt__OneTimeCharge__c": 25.0
+    },
+    {
+      "Id": "PBE-INT-005",
+      "Product2Id": "PROD-INT-005",
+      "UnitPrice": 54.99,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 54.99,
+      "vlocity_cmt__OneTimeCharge__c": 35.0
+    },
+    {
+      "Id": "PBE-MOB-001",
+      "Product2Id": "PROD-MOB-001",
+      "UnitPrice": 35.0,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 35.0,
+      "vlocity_cmt__OneTimeCharge__c": 25.0
+    },
+    {
+      "Id": "PBE-MOB-002",
+      "Product2Id": "PROD-MOB-002",
+      "UnitPrice": 45.0,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 45.0,
+      "vlocity_cmt__OneTimeCharge__c": 25.0
+    },
+    {
+      "Id": "PBE-MOB-003",
+      "Product2Id": "PROD-MOB-003",
+      "UnitPrice": 60.0,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 60.0,
+      "vlocity_cmt__OneTimeCharge__c": 35.0
+    },
+    {
+      "Id": "PBE-MOB-004",
+      "Product2Id": "PROD-MOB-004",
+      "UnitPrice": 75.0,
+      "IsActive": true,
+      "vlocity_cmt__RecurringCharge__c": 75.0,
+      "vlocity_cmt__OneTimeCharge__c": 35.0
+    }
+  ]
+}

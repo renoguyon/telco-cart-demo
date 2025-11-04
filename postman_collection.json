@@ -1,0 +1,309 @@
+{
+  "info": {
+    "name": "Telco Cart API - Happy Path",
+    "description": "Simple happy path flow testing session management, cart operations, and bundle discounts",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3030",
+      "type": "string"
+    },
+    {
+      "key": "sessionId1",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "sessionId2",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Create Session (H3B2G7)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.collectionVariables.set('sessionId1', pm.response.json().sessionId);"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"postalCode\": \"H3B2G7\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/sessions",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "sessions"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2. Initialize Cart",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId1}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart/initialize",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart", "initialize"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "3. Get Product Catalog",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId1}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/catalog/products",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "catalog", "products"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "4. Add Internet Product (PROD-INT-003)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId1}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"productId\": \"PROD-INT-003\",\n  \"quantity\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart/items",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart", "items"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "5. Get Cart Summary (Internet only)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId1}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart/summary",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart", "summary"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "6. Add Mobile Product (PROD-MOB-004)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId1}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"productId\": \"PROD-MOB-004\",\n  \"quantity\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart/items",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart", "items"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "7. Get Cart Summary (with bundle discount)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId1}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart/summary",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart", "summary"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "8. Replace Internet (PROD-INT-002)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId1}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"productId\": \"PROD-INT-002\",\n  \"quantity\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart/items",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart", "items"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "9. Create Second Session",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.collectionVariables.set('sessionId2', pm.response.json().sessionId);"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"postalCode\": \"H3B2G7\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/sessions",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "sessions"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "9b. Initialize Second Cart",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId2}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart/initialize",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart", "initialize"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "10. Get First Cart (should be unchanged)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId1}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "11. Get Second Cart (should be empty)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-session-id",
+            "value": "{{sessionId2}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/cart",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "cart"]
+        }
+      },
+      "response": []
+    }
+  ]
+}

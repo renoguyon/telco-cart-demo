@@ -1,0 +1,50 @@
+{
+  "name": "telco-cart-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "check:types": "tsc --noEmit --skipLibCheck",
+    "dev": "tsx watch ./src/server.ts",
+    "lint": "eslint --ext .ts,.tsx ./src",
+    "lint:fix": "eslint --ext .ts,.tsx ./src --fix",
+    "lint:tests": "eslint --ext .ts,.tsx ./tests --fix",
+    "start": "node dist/server.js",
+    "test:unit": "VITEST_MODE=unit vitest run tests/unit",
+    "test:unit:ui": "VITEST_MODE=unit vitest --ui tests/unit",
+    "test:func": "VITEST_MODE=functional vitest run tests/functional",
+    "test:func:ui": "VITEST_MODE=functional vitest --ui tests/functional",
+    "test:all": "pnpm test:unit && pnpm test:func"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/express": "^4.17.25",
+    "@types/node": "^24.10.0",
+    "@types/supertest": "^6.0.3",
+    "@vitest/ui": "^4.0.6",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.4",
+    "prettier": "^3.6.2",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "supertest": "^7.1.4",
+    "tsc-alias": "^1.8.16",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.3",
+    "vitest": "^4.0.6"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "dotpress": "^1.2.1",
+    "express": "^4.21.2",
+    "zod": "^4.1.12"
+  },
+  "packageManager": "pnpm@10.8.1+sha512.c50088ba998c67b8ca8c99df8a5e02fd2ae2e2b29aaf238feaa9e124248d3f48f9fb6db2424949ff901cffbb5e0f0cc1ad6aedb602cd29450751d11c35023677"
+}

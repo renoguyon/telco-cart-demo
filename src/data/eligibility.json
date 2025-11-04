@@ -1,0 +1,70 @@
+{
+  "postalCodeMappings": [
+    {
+      "postalCode": "H3B2G7",
+      "fiber": true,
+      "dsl": false,
+      "mobile5g": true
+    },
+    {
+      "postalCode": "H2X1Y8",
+      "fiber": true,
+      "dsl": true,
+      "mobile5g": true
+    },
+    {
+      "postalCode": "G1R4P5",
+      "fiber": false,
+      "dsl": true,
+      "mobile5g": false
+    },
+    {
+      "postalCode": "M5H2N2",
+      "fiber": true,
+      "dsl": true,
+      "mobile5g": true
+    },
+    {
+      "postalCode": "V6B1A1",
+      "fiber": true,
+      "dsl": false,
+      "mobile5g": true
+    },
+    {
+      "postalCode": "T2P2M5",
+      "fiber": false,
+      "dsl": true,
+      "mobile5g": true
+    },
+    {
+      "postalCode": "K1A0B1",
+      "fiber": true,
+      "dsl": true,
+      "mobile5g": false
+    },
+    {
+      "postalCode": "E1C4K8",
+      "fiber": false,
+      "dsl": true,
+      "mobile5g": false
+    },
+    {
+      "postalCode": "S7K1J5",
+      "fiber": false,
+      "dsl": false,
+      "mobile5g": true
+    },
+    {
+      "postalCode": "R3C0V8",
+      "fiber": true,
+      "dsl": true,
+      "mobile5g": true
+    },
+    {
+      "postalCode": "A1A1A1",
+      "fiber": false,
+      "dsl": false,
+      "mobile5g": false
+    }
+  ]
+}
